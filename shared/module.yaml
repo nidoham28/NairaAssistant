@@ -4,6 +4,11 @@ product:
 
 dependencies:
   - $kotlin.serialization.json
+  - $libs.kotlinx.coroutines.core
+  - $libs.okhttp
+  - $libs.okhttp.sse
+  - $libs.commons.text
+  - $libs.kotlinx.datetime
 
   - $compose.runtime
   - $compose.foundation
@@ -17,7 +22,6 @@ dependencies:
 
 dependencies@android:
   - $compose.uiTooling
-  - $libs.okhttp
   - $libs.quickjs.wrapper
 
 settings:
